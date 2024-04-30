@@ -28,10 +28,8 @@
 **What went well**
 * Setting up ProData Prototype platform on Docker and Kubernetes 
 
-
 **What to improve**
 * RND skills to identify loop holes in tools
-
 
 **Action Plans**
 * Analyse the expected druid supervisor json shared by Matt to understand steps for kafka -> druid ingestion.
