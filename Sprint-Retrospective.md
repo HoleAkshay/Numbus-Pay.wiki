@@ -20,3 +20,6 @@
 * At the beginning we can limit tasks in DoD
 * More clear scope ( in case of Business Obj Model -progresssively building model based on defined use cases)
 * Design doc for DB schemas / classes -at first focusing on particular category of pojos/classes
+
+
+## Pro-Data
