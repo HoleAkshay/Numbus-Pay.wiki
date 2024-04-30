@@ -22,4 +22,20 @@
 * Design doc for DB schemas / classes -at first focusing on particular category of pojos/classes
 
 
+
 ## Pro-Data
+
+**What went well**
+
+
+* Setting up ProData Prototype platform on Docker and Kubernetes 
+
+**What to improve**
+
+* RND skills to identify loop holes in tools
+
+**Action Plans**
+
+* Analyse the expected druid supervisor json shared by Matt to understand steps for kafka -> druid ingestion.
+
+
