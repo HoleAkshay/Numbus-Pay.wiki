@@ -1,0 +1,17 @@
+#+BEGIN_QUOTE
+* Home
+
+#+END_QUOTE
+
+*** About
+
+ The purpose of this project is to Initiate secure debit/credit card transactions seamlessly and Provide the ability to reverse transactions swiftly and efficiently.
+
+
+*** Features
+
+*Service Features:*
+   * *Financial Initiation* : Initiate secure debit/credit card transactions seamlessly.
+   * *Reversal Initiation* : Provide the ability to reverse transactions swiftly and efficiently.
+
+
