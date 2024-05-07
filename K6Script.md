@@ -54,3 +54,60 @@
 >```
 >docker pull grafana/k6
 >```
+
+
+## Running k6
+>
+>**Run local tests**
+>Create and initialize a new script by running the following command:
+>```
+>k6 new
+>```
+>or
+>```
+>k6 new my-test.js
+>```
+>This command creates a new script file named script.js in the current directory. You can also specify a different file name as an argument to the k6 new command, for example k6 new my-test.js.
+>
+>**Run k6 with the following command:**
+>```
+>k6 run script.js
+>```
+>
+>**Add VUs**
+>
+>Now run a load test with more than one virtual user and a longer duration:
+>```
+>k6 run --vus 10 --duration 30s script.js
+>```
+>
+>**Set options**
+>nstead of typing --vus 10 and --duration 30s each time you run the script, you can set the options in your Script.js file
+>```
+>import http from 'k6/http';
+>import { sleep } from 'k6';
+>export const options = {
+>  vus: 10,
+>  duration: '30s',
+>};
+>export default function () {
+>  http.get('http://test.k6.io');
+>  sleep(1);
+>}
+>```
+>
+>
+>**Execution modes**
+>
+>**Local**
+>the test execution happens entirely on a single machine, container, or CI server.
+>```
+>k6 run script.js
+>```
+>
+>**Cloud**
+>the test runs on [k6 Cloud](https://k6.io/docs/cloud/creating-and-running-a-test/cloud-tests-from-the-cli/) or [Grafana Cloud k6](https://grafana.com/docs/grafana-cloud/k6/get-started/run-cloud-tests-from-the-cli/)
+>```
+>k6 cloud script.js
+>```
+
