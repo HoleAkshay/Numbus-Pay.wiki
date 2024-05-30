@@ -35,6 +35,6 @@
 >
 >Using SSO can decrease IT costs by reducing the number of required passwords to just one, and can also be used to strengthen B2B partnerships. Using federated SSO (or federated identity management) can help separate organizations and third parties, such as application vendors or partners, share identities and authenticate users across domains. When two domains are federated, a user can authenticate to one domain and then access resources in the other domain without having to sign on again.
 
-![OpenID Connect Flow](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.simpleorientedarchitecture.com%2Fopenid-connect-in-a-nutshell%2F&psig=AOvVaw0T8eMQyBhxpUFw6b-M_8NW&ust=1717067788839000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCNjInZLesoYDFQAAAAAdAAAAABAE)
+![OpenID Connect Flow](https://www.google.com/url?sa=i&url=https%3A%2F%2Fhelp.tableau.com%2Fcurrent%2Fserver%2Fen-us%2Fopenid_auth.htm&psig=AOvVaw00LeiOv7E7axDWEKGOFM8z&ust=1717068949946000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCNiLwrjisoYDFQAAAAAdAAAAABAE)
 
 
