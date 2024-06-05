@@ -63,6 +63,17 @@
 >* [Refresh Token Grant](https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/): The flow that involves the exchange of a Refresh Token for a new Access Token.
 
 
+## What’s the Difference Between Oauth 1.0 and Oauth 2.0?
+>OAuth 2.0 is a completely rewritten framework of OAuth 1.0, and the 1.0 version is regarded as a protocol that uses different terminology and terms.
+>
+>The main difference in function is how both versions categorize duties and end-user experience.
+>
+>OAuth 1.0 has a consumer, service provider, and user, and it doesn’t explicitly separate the roles of the resource server and authorization server.
+>
+>On the other hand, OAuth 2.0 has a client, authorization server, resource server, and resource owner. That’s why these versions don’t have backward compatibility.
+>
+>OAuth 2.0 offers specific authorization flows for web applications, desktop applications, mobile phones, [smart devices](https://www.upguard.com/blog/internet-of-things-iot), and non-browser-based applications such as API-based services.
+
 
 
 
