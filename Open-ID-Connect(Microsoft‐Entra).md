@@ -44,7 +44,22 @@
 ![convergence-scenarios-webapp](https://github.com/HoleAkshay/Numbus-Pay/assets/166587056/a0d615cf-e070-417c-bff8-6b58d41ff0c5)
 
 
+# Microsoft‐Entra
 
+## What is Microsoft Entra ID?
+>Microsoft Entra ID is a cloud-based identity and access management service that your employees can use to access external resources. Example resources include Microsoft 365, the Azure portal, and thousands of other SaaS applications.
+>
+>Microsoft Entra ID also helps them access internal resources like apps on your corporate intranet, and any cloud apps developed for your own organization. To learn how to create a tenant, see [Quickstart: Create a new tenant in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/create-new-tenant).
+>
+>To learn the differences between Active Directory and Microsoft Entra ID, see [Compare Active Directory to Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/compare). You can also refer to [Microsoft Cloud for Enterprise Architects Series](https://learn.microsoft.com/en-us/microsoft-365/solutions/cloud-architecture-models) posters to better understand the core identity services in Azure like Microsoft Entra ID and Microsoft-365.
+
+
+## What are the Microsoft Entra ID licenses?
+>**Microsoft Entra ID Free**. Provides user and group management, on-premises directory synchronization, basic reports, self-service password change for cloud users, and single sign-on across Azure, Microsoft 365, and many popular SaaS apps.
+>
+>**Microsoft Entra ID P1**. In addition to the Free features, P1 also lets your hybrid users access both on-premises and cloud resources. It also supports advanced administration, such as dynamic groups, self-service group management, Microsoft Identity Manager, and cloud write-back capabilities, which allow self-service password reset for your on-premises users.
+>
+>**Microsoft Entra ID P2**. In addition to the Free and P1 features, P2 also offers [Microsoft Entra ID Protection](https://learn.microsoft.com/en-us/entra/id-protection/overview-identity-protection) to help provide risk-based Conditional Access to your apps and critical company data and [Privileged Identity Management](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-getting-started) to help discover, restrict, and monitor administrators and their access to resources and to provide just-in-time access when needed.
 
 
 
