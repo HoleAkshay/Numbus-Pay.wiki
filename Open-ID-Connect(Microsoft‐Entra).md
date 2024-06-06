@@ -13,6 +13,8 @@
 >    OpenID Connect enables an Internet identity ecosystem through easy integration and support, security and privacy-preserving configuration, interoperability, wide support of clients and devices, and enabling any entity to be an OpenID Provider (OP).
 >
 
+<img width="677" alt="OIDC_diagram" src="https://github.com/HoleAkshay/Numbus-Pay/assets/166587056/7182bfe3-4315-4ca3-b14e-e4c7d7da2111">
+
 **The OpenID Connect protocol, in abstract, follows these steps:**
 >1. End user navigates to a website or web application via a browser.
 >2. End user clicks sign-in and types their username and password.
@@ -35,6 +37,7 @@
 >
 >Using SSO can decrease IT costs by reducing the number of required passwords to just one, and can also be used to strengthen B2B partnerships. Using federated SSO (or federated identity management) can help separate organizations and third parties, such as application vendors or partners, share identities and authenticate users across domains. When two domains are federated, a user can authenticate to one domain and then access resources in the other domain without having to sign on again.
 
-![OpenID Connect Flow](https://www.google.com/url?sa=i&url=https%3A%2F%2Fhelp.tableau.com%2Fcurrent%2Fserver%2Fen-us%2Fopenid_auth.htm&psig=AOvVaw00LeiOv7E7axDWEKGOFM8z&ust=1717068949946000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCNiLwrjisoYDFQAAAAAdAAAAABAE)
+
+
 
 
