@@ -122,3 +122,30 @@
 >* Scope - A way to constrain where those permissions are applicable.
 >
 >You can [create role assignments](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/manage-roles-portal) and [list the role assignments](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/view-assignments) using the Microsoft Entra admin center, [Microsoft Graph PowerShell](https://learn.microsoft.com/en-us/powershell/microsoftgraph/overview), or Microsoft Graph API. Azure CLI is not supported for Microsoft Entra role assignments.
+
+
+## Authenticate applications and users with Microsoft Entra ID
+>A primary Microsoft Entra ID function for apps is authentication, the process in which users declare their identity with a personal identifier, like a username or email address. Proof of the identity is provided. The proof could be a password, multifactor authentication artifact, a biometric, or passwordless consent.
+
+&nbsp;
+
+&nbsp;
+
+#  Secure Java Spring Boot apps using Microsoft Entra ID
+>This article demonstrates a Java Spring Boot web app that signs in users on your Microsoft Entra ID tenant using the [Microsoft Entra ID Spring Boot Starter client library for Java](https://mvnrepository.com/artifact/com.azure.spring/spring-cloud-azure-starter-active-directory). It uses the OpenID Connect protocol.
+
+![topology-spring](https://github.com/HoleAkshay/Numbus-Pay/assets/166587056/1628ce78-0ead-4844-8fd5-8928202c5e1c)
+
+>The client app uses the Microsoft Entra ID Spring Boot Starter client library for Java to sign-in a user and obtain an ID token from Microsoft Entra ID. The ID token proves that the user is authenticated with Microsoft Entra ID and enables the user to access protected routes.
+
+
+## Register the sample applications with your Microsoft Entra ID tenant
+&nbsp;
+
+### Register the app (java-spring-webapp-auth)
+>1. Navigate to the [Azure portal](https://portal.azure.com/) and select Microsoft Entra ID.
+
+>2. Select App Registrations on the navigation pane, then select New registration.
+
+<img src="https://github.com/HoleAkshay/Numbus-Pay/assets/166587056/a60e10d0-5b05-43b4-8be0-4b77cbf9703c" alt="AppRegistration" width="600"/>
+
