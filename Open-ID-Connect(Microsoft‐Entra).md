@@ -187,8 +187,46 @@
 >11. Copy and save the generated value for use in later steps. You need this value for your code's configuration files. This value isn't displayed again, and you can't retrieve it by any other means. So, be sure to save it from the Azure portal before you navigate to any other screen or pane.
 >
 <img src="https://github.com/HoleAkshay/Numbus-Pay/assets/166587056/5dea7dac-79f6-4c00-942d-a35656dcf045" alt="ClientSecret" width="700"/>
->
+
 >**Note:** This value isn't displayed again, and you can't retrieve it by any other means. So, be sure to save it from the Azure portal before you navigate to any other screen or pane.
+
+&nbsp;
+
+&nbsp;
+
+# Configure the app (java-spring-webapp-auth) to use your app registration
+
+>1. Open the project in your IDE.
+>
+>2. Open the src\main\resources\application.properties file.
+>
+>3. Add the below properties in your application.properties file 
+>
+>```
+>spring.security.oauth2.client.registration.{registrationId}.tenant-id={tenant-id}
+>spring.security.oauth2.client.registration.{registrationId}.client-id={client-id}
+>spring.security.oauth2.client.registration.{registrationId}.client-secret={client-secret}
+>spring.security.oauth2.client.registration.{registrationId}.scope=openid, profile, email
+>```
+>
+>**Note:** Replace all the details with your actual values.
+>
+>4. Add Issuer-URI in the properties file. It carries all the application details.
+>```
+>spring.security.oauth2.client.provider.nimpay.issuer-uri=https://login.microsoftonline.com/{tenant-id}/v2.0
+>```
+>To find issuer URI prepare well known URL 
+>```
+>https://login.microsoftonline.com/{tenant-id}/v2.0/.well-known/openid-configuration.
+>```
+>**Example**
+>```
+>https://login.microsoftonline.com/6d6a664a-b854-****-****-************/v2.0/.well-known/openid-configuration
+>```
+>
+> **Run the sample code**
+
+
 
 
 
