@@ -61,5 +61,64 @@
 >
 >**Microsoft Entra ID P2**. In addition to the Free and P1 features, P2 also offers [Microsoft Entra ID Protection](https://learn.microsoft.com/en-us/entra/id-protection/overview-identity-protection) to help provide risk-based Conditional Access to your apps and critical company data and [Privileged Identity Management](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-getting-started) to help discover, restrict, and monitor administrators and their access to resources and to provide just-in-time access when needed.
 
+## Features work in Microsoft Entra ID
+>
+| Category              | Description      |
+| --------------------- | ------------- |
+|Application management | Manage your cloud and on-premises apps using Application Proxy, single sign-on, the My Apps portal, and Software as a Service (SaaS) apps. For more information, see [How to provide secure remote access to on-premises applications](https://learn.microsoft.com/en-us/entra/identity/app-proxy) and [Application Management documentation](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/). |
+| Authentication        | Manage Microsoft Entra self-service password reset, Multifactor Authentication, custom banned password list, and smart lockout. For more information, see [Microsoft Entra authentication documentation](https://learn.microsoft.com/en-us/entra/identity/authentication/). |
+| Microsoft Entra ID for developers | Build apps that sign in all Microsoft identities, get tokens to call Microsoft Graph, other Microsoft APIs, or custom APIs. For more information, see [Microsoft identity platform (Microsoft Entra ID for developers)](https://learn.microsoft.com/en-us/entra/identity-platform/).|
+| Business-to-Business (B2B)| Manage your guest users and external partners, while maintaining control over your own corporate data. For more information, see [Microsoft Entra B2B documentation](https://learn.microsoft.com/en-us/entra/external-id/). |
+| Business-to-Customer (B2C) |Customize and control how users sign up, sign in, and manage their profiles when using your apps. For more information, see [Azure Active Directory B2C documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/). |
+| Conditional Access | Manage access to your cloud apps. For more information, see [Microsoft Entra Conditional Access documentation](https://learn.microsoft.com/en-us/entra/identity/conditional-access/).|
+| Device Management | anage how your cloud or on-premises devices access your corporate data. For more information, see [Microsoft Entra Device Management documentation](https://learn.microsoft.com/en-us/entra/identity/devices/). |
+| Domain services | Join Azure virtual machines to a domain without using domain controllers. For more information, see [Microsoft Entra Domain Services documentation](https://learn.microsoft.com/en-us/entra/identity/domain-services/). |
+| Enterprise users | Manage license assignments, access to apps, and set up delegates using groups and administrator roles. For more information, see [Microsoft Entra user management documentation](https://learn.microsoft.com/en-us/entra/identity/users/). |
+| Hybrid identity | Use Microsoft Entra Connect and Connect Health to provide a single user identity for authentication and authorization to all resources, regardless of location (cloud or on-premises). For more information, see [Hybrid identity documentation](https://learn.microsoft.com/en-us/entra/identity/hybrid/). |
+| Identity governance | Microsoft Entra ID P2 includes basic capabilities for privileged identity management (PIM), access reviews and entitlement management. Microsoft Entra ID Governance customers can manage their organization's identities and access through comprehensive employee, business partner, vendor, service, and app controls. For more information, see [Microsoft Entra ID Governance documentation](https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-overview) and [features by license](https://learn.microsoft.com/en-us/entra/id-governance/licensing-fundamentals#features-by-license). |
+| Identity protection | Detect potential vulnerabilities affecting your organization's identities, configure policies to respond to suspicious actions, and then take appropriate action to resolve them. For more information, see [Microsoft Entra ID Protection](https://learn.microsoft.com/en-us/entra/id-protection/). |
+| Managed identities for Azure resources | Provide your Azure services with an automatically managed identity in Microsoft Entra ID that can authenticate any Microsoft Entra-supported authentication service, including Key Vault. For more information, see [What is managed identities for Azure resources?](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview). |
+| Privileged identity management (PIM) | Manage, control, and monitor access within your organization. This feature includes access to resources in Microsoft Entra ID and Azure, and other Microsoft Online Services, like Microsoft 365 or Intune. For more information, see [Microsoft Entra Privileged Identity Management](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/). |
+| Monitoring and health | Gain insights into the security and usage patterns in your environment. For more information, see [Microsoft Entra monitoring and health](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/). |
+| Workload identities | Give an identity to your software workload (such as an application, service, script, or container) to authenticate and access other services and resources. For more information, see [workload identities faqs](https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-faqs). |
 
 
+## Microsoft Entra authentication
+>One of the main features of an identity platform is to verify, or authenticate, credentials when a user signs in to a device, application, or service. In Microsoft Entra ID, authentication involves more than just the verification of a username and password. To improve security and reduce the need for help desk assistance, Microsoft Entra authentication includes the following components:
+
+## Application management in Microsoft Entra ID
+>Application management in Microsoft Entra ID is the process of creating, configuring, managing, and monitoring applications in the cloud. When an [application](https://learn.microsoft.com/en-us/entra/identity-platform/app-objects-and-service-principals) is registered in a Microsoft Entra tenant, users who are already assigned to it can securely access it. Many types of applications can be registered in Microsoft Entra ID. For more information, see [Application types for the Microsoft identity platform](https://learn.microsoft.com/en-us/entra/identity-platform/v2-app-types).
+
+## Role-based access control in Microsoft Entra ID
+>This article describes how to understand Microsoft Entra role-based access control. Microsoft Entra roles allow you to grant granular permissions to your admins, abiding by the principle of least privilege. Microsoft Entra built-in and custom roles operate on concepts similar to those you find in [the role-based access control system for Azure resources](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview) (Azure roles). The [difference between these two role-based access control systems](https://learn.microsoft.com/en-us/azure/role-based-access-control/rbac-and-directory-admin-roles) is:
+>* Microsoft Entra roles control access to Microsoft Entra resources such as users, groups, and applications using the Microsoft Graph API
+>* Azure roles control access to Azure resources such as virtual machines or storage using Azure Resource Management
+>Both systems contain similarly used role definitions and role assignments. However, Microsoft Entra role permissions can't be used in Azure custom roles and vice versa.
+>
+>
+>**Understand Microsoft Entra role-based access control**
+>
+>Microsoft Entra ID supports two types of roles definitions:
+>
+>* [Built-in roles](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference)
+>* [Custom roles](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/custom-create)
+
+## Role definition
+>A role definition, or role, is a collection of permissions. A role definition lists the operations that can be performed on Microsoft Entra resources, such as create, read, update, and delete. There are two types of roles in Microsoft Entra ID:
+>
+>* Built-in roles created by Microsoft that can't be changed.
+>* Custom roles created and managed by your organization.
+
+
+>The following diagram shows an example of a role assignment. In this example, Chris has been assigned the App Registration Administrator custom role at the scope of the Contoso Widget Builder app registration. The assignment grants Chris the permissions of the App Registration Administrator role for only this specific app registration.
+
+![rbac-overview](https://github.com/HoleAkshay/Numbus-Pay/assets/166587056/1cd6b479-b704-4d0f-aa57-de770da0b9ba)
+
+## Role assignment
+>A role assignment is a Microsoft Entra resource that attaches a role definition to a security principal at a particular scope to grant access to Microsoft Entra resources. Access is granted by creating a role assignment, and access is revoked by removing a role assignment. At its core, a role assignment consists of three elements:
+>
+>* Security principal - An identity that gets the permissions. It could be a user, group, or a service principal.
+>* Role definition - A collection of permissions.
+>* Scope - A way to constrain where those permissions are applicable.
+>
+>You can [create role assignments](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/manage-roles-portal) and [list the role assignments](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/view-assignments) using the Microsoft Entra admin center, [Microsoft Graph PowerShell](https://learn.microsoft.com/en-us/powershell/microsoftgraph/overview), or Microsoft Graph API. Azure CLI is not supported for Microsoft Entra role assignments.
