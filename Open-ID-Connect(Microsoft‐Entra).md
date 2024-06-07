@@ -140,12 +140,55 @@
 
 
 ## Register the sample applications with your Microsoft Entra ID tenant
+
 &nbsp;
 
 ### Register the app (java-spring-webapp-auth)
 >1. Navigate to the [Azure portal](https://portal.azure.com/) and select Microsoft Entra ID.
 
 >2. Select App Registrations on the navigation pane, then select New registration.
-
 <img src="https://github.com/HoleAkshay/Numbus-Pay/assets/166587056/a60e10d0-5b05-43b4-8be0-4b77cbf9703c" alt="AppRegistration" width="600"/>
+
+&nbsp;
+>3. In the Register an application page that appears, enter the following application registration information:
+>
+>In the **Name** section, enter a meaningful application name for display to users of the app - for example, java-spring-webapp-auth.
+>Under Supported account types, select Accounts in this organizational directory only.
+>In the **Redirect URI** (optional) section, select Web in the combo-box and enter the following redirect URI: 
+>
+>
+>Format of Redirect URI
+>```
+>http://localhost:8080/login/oauth2/code/{registrationId}
+>```
+>
+>**Note:** Always use a unique registration ID for your app.
+&nbsp;
+<img src="https://github.com/HoleAkshay/Numbus-Pay/assets/166587056/a33c1b4d-e02b-4539-b77e-9088743f9ecc" alt="AppRegistration2" width="600"/>
+
+&nbsp;
+
+>4. Select Register to create the application.
+>5. On the app's registration page, find and copy the Application (client) ID value to use later. You use this value in your app's configuration file or files.
+>
+<img src="https://github.com/HoleAkshay/Numbus-Pay/assets/166587056/57d17ecc-4403-4d3e-a7f4-c49c2d3a0605" alt="AppHomePage" width="600"/>
+
+>6. On the app's registration page, select Certificates & secrets on the navigation pane to open the page where you can generate secrets and upload certificates.
+>
+>7. In the Client secrets section, select New client secret.
+<img src="https://github.com/HoleAkshay/Numbus-Pay/assets/166587056/e030b9b1-dc43-443f-9558-be48e011d51d" alt="AddClientSecrets" width="600"/>
+
+>8. Type a description - for example, app secret.
+>
+>9. Select one of the available durations: In 1 year, In 2 years, or Never Expires.
+>
+>10. Select Add. The generated value is displayed.
+>
+>11. Copy and save the generated value for use in later steps. You need this value for your code's configuration files. This value isn't displayed again, and you can't retrieve it by any other means. So, be sure to save it from the Azure portal before you navigate to any other screen or pane.
+>
+<img src="https://github.com/HoleAkshay/Numbus-Pay/assets/166587056/5dea7dac-79f6-4c00-942d-a35656dcf045" alt="ClientSecret" width="700"/>
+>
+>**Note:** This value isn't displayed again, and you can't retrieve it by any other means. So, be sure to save it from the Azure portal before you navigate to any other screen or pane.
+
+
 
